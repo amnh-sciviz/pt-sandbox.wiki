@@ -16,3 +16,4 @@ Most documents can be found on [Google Drive](https://drive.google.com/drive/fol
 ## Meeting Notes
 
 1. [SciViz and Curatorial](https://drive.google.com/open?id=18wlftB_IiFECO9TyIyNxXMLrH0B5HEk5uswIOFwdTvo) _(2019-06-18)_
+2. [SciViz and Curatorial](https://docs.google.com/document/d/1s7xeaBgJJQ0wVu6NS3N17E00cBYiEQ1Guf8uUINvD3M/edit?usp=sharing) _(2019-07-03)_
