@@ -21,3 +21,4 @@ Most documents can be found on [Google Drive](https://drive.google.com/drive/fol
 2. [SciViz weekly](https://docs.google.com/document/d/1s7xeaBgJJQ0wVu6NS3N17E00cBYiEQ1Guf8uUINvD3M/edit?usp=sharing) _(2019-07-03)_
 3. [SciViz weekly](https://docs.google.com/document/d/1yMThXdYYeW6SP48DuIk1khsKuyW06OVEgj0Mh1N1JUA/edit?usp=sharing) _(2019-07-24)_
 4. [SciViz weekly](https://drive.google.com/open?id=1a5DzZSAnVlVB0C7mI5tROoiorV2-RGfkfip2nZIbt-Y) _(2019-07-31)_
+5. [SciViz bimonthly](https://docs.google.com/document/d/18Uqlgo9FnfRAX-gvCsBcWRMBo2E2qWGrc315Q0gH9qI/edit?usp=sharing) _(2019-08-21)
