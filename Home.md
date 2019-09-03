@@ -6,10 +6,15 @@ All prototypes and works-in-progress will be posted on the following website:
 
 [https://amnh-sciviz.github.io/pt-sandbox/](https://amnh-sciviz.github.io/pt-sandbox/)
 
+## Mock-ups
+
+1. [Visual language for construction of Mg2SiO4](https://amnh-sciviz.github.io/pt-sandbox/mockups/covalent_mg2sio4_2019-08-22c.png) _(2019-08-22)_
+
 ## Documents
 
 Most documents can be found on [Google Drive](https://drive.google.com/drive/folders/1Ggy0qUNVZsypaT-Hw6f809ZlZpx88kNa) and additional media can be found on [Dropbox](https://www.dropbox.com/home/G%26M%20Media). Here are documents used in presentations in chronological order starting with most recent:
 
+1. [Content for PT Interactive from Exhibitions](https://docs.google.com/document/d/14Phtd0Sk6uJTTnRhO8qEMCMdQL2-msHxYms7H3ZENrM/edit?usp=sharing) _(2019-08-19)_
 1. [Visual language and interactivity V2](https://docs.google.com/document/d/103Y0BuP5b3yA110JzgmpWjo3Ca7uxi377Sh5ZzkchOA/edit?usp=sharing) _(2019-07-31)_
 1. [Visual language of chemistry concepts](https://docs.google.com/document/d/1qCe3SV4ca7L1mg54usEK-v-tb_da_tM3-xdY7l_CJyQ/edit?usp=sharing) _(2019-06-25)_
 1. [Presentation document for first meeting with curatorial](https://docs.google.com/document/d/1BZjvWqhvpRwn9hgkPxOatYLG9dmLefIVo2KRBTJ6E3U/edit?usp=sharing) _(2019-06-18)_
