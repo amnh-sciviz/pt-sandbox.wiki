@@ -11,6 +11,11 @@ All prototypes and works-in-progress will be posted on the following website:
 1. [User flow for construction of Forsterite and Beryl](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/flow_2019-09-24.png) _(2019-09-24)_
 1. [Visual language for construction of Mg2SiO4](https://amnh-sciviz.github.io/pt-sandbox/mockups/covalent_mg2sio4_2019-08-22c.png) _(2019-08-22)_
 
+## Reference images
+
+1. [Chemistry reference images](https://github.com/amnh-sciviz/pt-sandbox/wiki/Chemistry-reference-images)
+2. [Images of hall](https://github.com/amnh-sciviz/pt-sandbox/wiki/Images-of-HGM)
+
 ## Documents
 
 Most documents can be found on [Google Drive](https://drive.google.com/drive/folders/1Ggy0qUNVZsypaT-Hw6f809ZlZpx88kNa) and additional media can be found on [Dropbox](https://www.dropbox.com/home/G%26M%20Media). Here are documents used in presentations in chronological order starting with most recent:
@@ -29,8 +34,3 @@ Most documents can be found on [Google Drive](https://drive.google.com/drive/fol
 4. [SciViz weekly](https://drive.google.com/open?id=1a5DzZSAnVlVB0C7mI5tROoiorV2-RGfkfip2nZIbt-Y) _(2019-07-31)_
 5. [SciViz bimonthly](https://docs.google.com/document/d/18Uqlgo9FnfRAX-gvCsBcWRMBo2E2qWGrc315Q0gH9qI/edit?usp=sharing) _(2019-08-21)_
 6. [SciViz bimonthly](https://docs.google.com/document/d/1BAtFigZkTruFW2aGoZn9diortiSZFW7cbOZMPOaRE80/edit?usp=sharing) _(2019-09-04)_
-
-## Reference images
-
-1. [Chemistry reference images](https://github.com/amnh-sciviz/pt-sandbox/wiki/Chemistry-reference-images)
-2. [Images of hall](https://github.com/amnh-sciviz/pt-sandbox/wiki/Images-of-HGM)
