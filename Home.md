@@ -35,3 +35,15 @@ Most documents can be found on [Google Drive](https://drive.google.com/drive/fol
 5. [Working group bimonthly](https://docs.google.com/document/d/18Uqlgo9FnfRAX-gvCsBcWRMBo2E2qWGrc315Q0gH9qI/edit?usp=sharing) _(2019-08-21)_
 6. [Working group bimonthly](https://docs.google.com/document/d/1BAtFigZkTruFW2aGoZn9diortiSZFW7cbOZMPOaRE80/edit?usp=sharing) _(2019-09-04)_
 7. [Working group bimonthly](https://docs.google.com/document/d/1XtZrptNuHVX5vpWyO8umQrgiEv7LOchj1saso_oo2b0/edit?usp=sharing) _(2019-10-02)_
+
+## External resources
+
+- [Mindat](https://www.mindat.org/) - open database of minerals, rocks, meteorites and the localities they come from
+- [Mineralogy Database](http://www.webmineral.com/)
+- [Mineral Evolution by Hazen](https://hazen.carnegiescience.edu/research/mineral-evolution), also [the paper](https://hazen.carnegiescience.edu/sites/hazen.gl.ciw.edu/files/242-Hazen-AmMin-2008.pdf)
+- [Crystal Structure Databases](https://serc.carleton.edu/research_education/crystallography/xldatabases.html)
+- Interactive Periodic Tables:
+   - [Ptable](https://www.ptable.com/)
+   - [Royal Society of Chemistry](http://www.rsc.org/periodic-table)
+- [Setting the Table](https://vis.sciencemag.org/periodic-table/) - A brief visual history of the periodic table
+- [Silicate Minerals](https://opentextbc.ca/geology/chapter/2-4-silicate-minerals/)
