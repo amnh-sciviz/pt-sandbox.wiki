@@ -18,7 +18,7 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Documents
 
-Most documents can be found on [Google Drive](https://drive.google.com/drive/folders/1Ggy0qUNVZsypaT-Hw6f809ZlZpx88kNa) and additional media can be found on [Dropbox](https://www.dropbox.com/home/G%26M%20Media). Here are documents used in presentations in chronological order starting with most recent:
+Most documents can be found on [Google Drive](https://drive.google.com/drive/folders/1Ggy0qUNVZsypaT-Hw6f809ZlZpx88kNa) and additional media can be found on [Dropbox](https://www.dropbox.com/home/Science%20Visualization/Projects/HoGM_2019). Here are documents used in presentations in chronological order starting with most recent:
 
 1. [Content for PT Interactive from Exhibitions](https://docs.google.com/document/d/14Phtd0Sk6uJTTnRhO8qEMCMdQL2-msHxYms7H3ZENrM/edit?usp=sharing) _(2019-08-19)_
 1. [Visual language and interactivity V2](https://docs.google.com/document/d/103Y0BuP5b3yA110JzgmpWjo3Ca7uxi377Sh5ZzkchOA/edit?usp=sharing) _(2019-07-31)_
