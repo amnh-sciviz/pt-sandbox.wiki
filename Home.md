@@ -8,6 +8,7 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Mock-ups
 
+1. ["Meta" storyboard illustrating a basic composition of the overall screens](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/meta_2019-10-08.png) _(2019-10-08)_
 1. [User flow for construction of Forsterite and Beryl](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/flow_2019-09-24.png) _(2019-09-24)_
 1. [Visual language for construction of Mg2SiO4](https://amnh-sciviz.github.io/pt-sandbox/mockups/covalent_mg2sio4_2019-08-22c.png) _(2019-08-22)_
 
