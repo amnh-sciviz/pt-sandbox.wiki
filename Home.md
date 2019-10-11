@@ -22,6 +22,7 @@ All prototypes and works-in-progress will be posted on the following website:
 Most documents can be found on in the following places:
 
 - [Google Drive](https://drive.google.com/drive/folders/1Ggy0qUNVZsypaT-Hw6f809ZlZpx88kNa) - for text documents and slideshows
+   - [Technical specifications](https://docs.google.com/document/d/1Cyay75K-_4KS60JoNsV3bNMH4la_CbCSL6qp8RDWfhI/edit?usp=sharing)
 - [Dropbox](https://www.dropbox.com/home/Science%20Visualization/Projects/HoGM_2019) - for label PDFs
    - [Systematics](https://www.dropbox.com/home/Science%20Visualization/Projects/HoGM_2019/Systematics)
    - [Periodic Table Interactive](https://www.dropbox.com/home/Science%20Visualization/Projects/HoGM_2019/Periodic%20Table%20Interactive) - also includes folders for source files for mock-ups and graphics
