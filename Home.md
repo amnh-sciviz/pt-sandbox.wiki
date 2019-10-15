@@ -30,7 +30,7 @@ Most documents can be found on in the following places:
 
 Here are documents used in meetings in chronological order starting with most recent:
 
-1. [A high-level inventory of different directions we can go in for overall UX](https://docs.google.com/document/d/196XKNCI2K1AZmIxQUjR-u6_ud6ghudAHuks1PsKRMtw/edit?usp=sharing)
+1. [A high-level inventory of different directions we can go in for overall UX](https://docs.google.com/document/d/196XKNCI2K1AZmIxQUjR-u6_ud6ghudAHuks1PsKRMtw/edit?usp=sharing) _(2019-10-15)_
 1. [Content for PT Interactive from Exhibitions](https://docs.google.com/document/d/14Phtd0Sk6uJTTnRhO8qEMCMdQL2-msHxYms7H3ZENrM/edit?usp=sharing) _(2019-08-19)_
 1. [Visual language and interactivity V2](https://docs.google.com/document/d/103Y0BuP5b3yA110JzgmpWjo3Ca7uxi377Sh5ZzkchOA/edit?usp=sharing) _(2019-07-31)_
 1. [Visual language of chemistry concepts](https://docs.google.com/document/d/1qCe3SV4ca7L1mg54usEK-v-tb_da_tM3-xdY7l_CJyQ/edit?usp=sharing) _(2019-06-25)_
