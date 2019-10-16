@@ -16,6 +16,8 @@ Periodic Table from panel
 
 ![Ring](https://github.com/amnh-sciviz/pt-sandbox/blob/master/reference_images/ring_silicates.png)
 
+![Beryl Structure](https://github.com/amnh-sciviz/pt-sandbox/blob/master/reference_images/beryl_structure.png)
+
 ![Chain](https://github.com/amnh-sciviz/pt-sandbox/blob/master/reference_images/chain_silicates.png)
 
 ![Framework](https://github.com/amnh-sciviz/pt-sandbox/blob/master/reference_images/framework_silicates.png)
