@@ -47,6 +47,8 @@ Here are documents used in meetings in chronological order starting with most re
 5. [Working group bimonthly](https://docs.google.com/document/d/18Uqlgo9FnfRAX-gvCsBcWRMBo2E2qWGrc315Q0gH9qI/edit?usp=sharing) _(2019-08-21)_
 6. [Working group bimonthly](https://docs.google.com/document/d/1BAtFigZkTruFW2aGoZn9diortiSZFW7cbOZMPOaRE80/edit?usp=sharing) _(2019-09-04)_
 7. [Working group bimonthly](https://docs.google.com/document/d/1XtZrptNuHVX5vpWyO8umQrgiEv7LOchj1saso_oo2b0/edit?usp=sharing) _(2019-10-02)_
+8. [Working group bimonthly](https://docs.google.com/document/d/1oylEb7K26I9qcs2AIyvkU-RmEvo-p6KGLpTnrQvhYFY/edit?usp=sharing) _(2019-10-16)_
+9. [Working group media](https://docs.google.com/document/d/1aSavm1U12CVtqUEwKNdXQs7Q5WR5Wfwx01X4kFZ9Ndg/edit?usp=sharing) _(2019-10-16)_
 
 ## External resources
 
