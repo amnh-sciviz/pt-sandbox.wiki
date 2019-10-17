@@ -64,7 +64,8 @@ Here are documents used in meetings in chronological order starting with most re
    - [Accessing the Periodic Table](https://veroniiiica.com/2017/10/11/accessing-the-periodic-table/)
    - [APH Periodic Table](https://www.perkinselearning.org/accessible-science/activities/adapting-aph-periodic-table-indicate-major-element-groups)
 - [Setting the Table](https://vis.sciencemag.org/periodic-table/) - A brief visual history of the periodic table
-- [Silicate Minerals](https://opentextbc.ca/geology/chapter/2-4-silicate-minerals/)
+- [Silicate Minerals 1](https://opentextbc.ca/geology/chapter/2-4-silicate-minerals/)
+- [Silicate Minerals 2](https://www.visionlearning.com/en/library/Earth-Science/6/The-Silicate-Minerals/140)
 - Gamification in museum
    - [Gamifying Museums](https://blooloop.com/features/gamification-museums-aardman-amnh/)
    - [Level Up?: Gamification in Museums](https://www.academia.edu/38553747/Level_Up_Gamification_in_Museums)
