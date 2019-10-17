@@ -59,5 +59,6 @@ Here are documents used in meetings in chronological order starting with most re
 - Interactive Periodic Tables:
    - [Ptable](https://www.ptable.com/)
    - [Royal Society of Chemistry](http://www.rsc.org/periodic-table)
+   - [INL Ptable](https://inl.gov/periodic-table/)
 - [Setting the Table](https://vis.sciencemag.org/periodic-table/) - A brief visual history of the periodic table
 - [Silicate Minerals](https://opentextbc.ca/geology/chapter/2-4-silicate-minerals/)
