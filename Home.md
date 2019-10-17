@@ -60,5 +60,8 @@ Here are documents used in meetings in chronological order starting with most re
    - [Ptable](https://www.ptable.com/)
    - [Royal Society of Chemistry](http://www.rsc.org/periodic-table)
    - [INL Ptable](https://inl.gov/periodic-table/)
+- Accessible Periodic Table:
+   - [Accessing the Periodic Table](https://veroniiiica.com/2017/10/11/accessing-the-periodic-table/)
+   - [APH Periodic Table](https://www.perkinselearning.org/accessible-science/activities/adapting-aph-periodic-table-indicate-major-element-groups)
 - [Setting the Table](https://vis.sciencemag.org/periodic-table/) - A brief visual history of the periodic table
 - [Silicate Minerals](https://opentextbc.ca/geology/chapter/2-4-silicate-minerals/)
