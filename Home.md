@@ -8,7 +8,7 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Mock-ups
 
-1. [Overall UX possibilities Mockups x3](https://docs.google.com/presentation/d/1oVRtXlSUmU5fQaUlzp64RokrMrQ_5tt0LmOH3BU3LfY/edit#slide=id.p) _(2019-10-18)_
+1. [Overall UX possibilities & Mockups x3](https://docs.google.com/presentation/d/1oVRtXlSUmU5fQaUlzp64RokrMrQ_5tt0LmOH3BU3LfY/edit#slide=id.p) _(2019-10-18)_
 2. [Accessibility and gamification features illustration](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/accessibility_2019-10-15.png) _(2019-10-15)_
 3. ["Meta" storyboard illustrating a basic composition of the overall screens](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/meta_2019-10-08.png) _(2019-10-08)_
 4. [User flow for construction of Forsterite and Beryl](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/flow_2019-09-24.png) _(2019-09-24)_
