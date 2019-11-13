@@ -8,11 +8,14 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Mock-ups
 
+1. User flow mock-ups from _2019-11-13_ Curatorial meeting
+    - [Build version](https://xd.adobe.com/view/4c8853ba-cd7a-418e-404b-8a4ac1bede1a-3ab9/)
+    - [Breakdown version](https://xd.adobe.com/view/b35acb06-91ea-445b-4f8f-e85af3dea2d1-c56b/)
 1. [Overall UX possibilities & Mockups x3](https://docs.google.com/presentation/d/1oVRtXlSUmU5fQaUlzp64RokrMrQ_5tt0LmOH3BU3LfY/edit#slide=id.p) _(2019-10-18)_
-2. [Accessibility and gamification features illustration](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/accessibility_2019-10-15.png) _(2019-10-15)_
-3. ["Meta" storyboard illustrating a basic composition of the overall screens](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/meta_2019-10-08.png) _(2019-10-08)_
-4. [User flow for construction of Forsterite and Beryl](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/flow_2019-09-24.png) _(2019-09-24)_
-5. [Visual language for construction of Mg2SiO4](https://amnh-sciviz.github.io/pt-sandbox/mockups/covalent_mg2sio4_2019-08-22c.png) _(2019-08-22)_
+1. [Accessibility and gamification features illustration](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/accessibility_2019-10-15.png) _(2019-10-15)_
+1. ["Meta" storyboard illustrating a basic composition of the overall screens](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/meta_2019-10-08.png) _(2019-10-08)_
+1. [User flow for construction of Forsterite and Beryl](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/flow_2019-09-24.png) _(2019-09-24)_
+1. [Visual language for construction of Mg2SiO4](https://amnh-sciviz.github.io/pt-sandbox/mockups/covalent_mg2sio4_2019-08-22c.png) _(2019-08-22)_
 
 ## Reference images
 
