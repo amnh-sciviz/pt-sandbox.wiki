@@ -35,6 +35,7 @@ Most documents can be found on in the following places:
 Here are documents used in meetings in chronological order starting with most recent:
 
 1. [List of minerals and mineral groups from Exhibitions](https://drive.google.com/open?id=1Y_wTJBz3q89Lif2pfnJeGJfKRO9fbZdr) _(2019-11-13)_
+    1. [A document that goes into more detail of each mineral/group](https://docs.google.com/document/d/1yhYxUa5sRh_zbZRZPP5hh5Qfpvcv4xrvAY2GCYj6Ypc/edit#) _(2019-11-15)_
 1. [Periodic Table Big Ideas from Exhibitions](https://drive.google.com/file/d/15f8njRQFakRuxheW1UoBKVHFNxmehsIG/view?usp=sharing) _(2019-10-16)_
 1. [A high-level inventory of different directions we can go in for overall UX](https://docs.google.com/document/d/196XKNCI2K1AZmIxQUjR-u6_ud6ghudAHuks1PsKRMtw/edit?usp=sharing) _(2019-10-15)_
 1. [Content for PT Interactive from Exhibitions](https://docs.google.com/document/d/14Phtd0Sk6uJTTnRhO8qEMCMdQL2-msHxYms7H3ZENrM/edit?usp=sharing) _(2019-08-19)_
