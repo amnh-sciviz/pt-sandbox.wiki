@@ -8,6 +8,7 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Mock-ups
 
+1. [User flow mock-up that focuses on making different minerals from the same base unit (silicate)](https://xd.adobe.com/view/4de6d9f8-a023-4604-7ee0-fca80b0ac21a-3bd7/) _(2019-11-27)_
 1. User flow mock-ups from _2019-11-13_ Curatorial meeting
     - [Build version](https://xd.adobe.com/view/4c8853ba-cd7a-418e-404b-8a4ac1bede1a-3ab9/)
     - [Breakdown version](https://xd.adobe.com/view/b35acb06-91ea-445b-4f8f-e85af3dea2d1-c56b/)
