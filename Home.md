@@ -8,7 +8,7 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Mock-ups
 
-1. [Mockups for relationship between of interactivity to the Periodic Table]
+1. Mockups for relationship between interactivity and the Periodic Table
    - [A large periodic table in the background highlighting elements as they are interacted with](https://slack-files.com/T1JFEB82Z-FRL77M0LX-35bd0451d4) _(2019-12-10)_
 1. [User flow mock-up that focuses on making different minerals from the same base unit (silicate)](https://xd.adobe.com/view/37b2f4c4-ee7c-4a13-7d3e-acdc74e74a2d-4183/) _(2019-12-06)_
    - [Branching option A](https://xd.adobe.com/view/fd582ad8-4242-4ba4-7425-83a25ef6fc3f-8b69/) - Explicitly give users the choices
