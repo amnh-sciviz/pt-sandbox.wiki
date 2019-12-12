@@ -51,17 +51,17 @@ Here are documents used in meetings in chronological order starting with most re
 1. [Mock-ups of variations](https://docs.google.com/document/d/1w7etsSM2nfRqKIyZ4j1LCnzITUqGccp9JzpNAMwJJkQ/edit?usp=sharing) _(2019-05-08)_
 
 ## Meeting Notes
-
+1. [Working group bimonthly](https://docs.google.com/document/d/1-r2ZqILZOk9ICa7OPXFK97ItEjh_80tzFXW-IXvWgmc/edit?usp=sharing) _(2019-12-11)_
+1. [Working group bimonthly](https://docs.google.com/document/d/1SL6mMTUyFUPgrBChO_OeHVjio8Vnp1s80GVrXdSPKSU/edit?usp=sharing) _(2019-11-13)_
+1. [Working group media](https://docs.google.com/document/d/1aSavm1U12CVtqUEwKNdXQs7Q5WR5Wfwx01X4kFZ9Ndg/edit?usp=sharing) _(2019-10-16)_
+1. [Working group bimonthly](https://docs.google.com/document/d/1oylEb7K26I9qcs2AIyvkU-RmEvo-p6KGLpTnrQvhYFY/edit?usp=sharing) _(2019-10-16)_
+1. [Working group bimonthly](https://docs.google.com/document/d/1XtZrptNuHVX5vpWyO8umQrgiEv7LOchj1saso_oo2b0/edit?usp=sharing) _(2019-10-02)_
+1. [Working group bimonthly](https://docs.google.com/document/d/1BAtFigZkTruFW2aGoZn9diortiSZFW7cbOZMPOaRE80/edit?usp=sharing) _(2019-09-04)_
+1. [Working group bimonthly](https://docs.google.com/document/d/18Uqlgo9FnfRAX-gvCsBcWRMBo2E2qWGrc315Q0gH9qI/edit?usp=sharing) _(2019-08-21)_
+1. [Working group weekly](https://drive.google.com/open?id=1a5DzZSAnVlVB0C7mI5tROoiorV2-RGfkfip2nZIbt-Y) _(2019-07-31)_
+1. [Working group weekly](https://docs.google.com/document/d/1yMThXdYYeW6SP48DuIk1khsKuyW06OVEgj0Mh1N1JUA/edit?usp=sharing) _(2019-07-24)_
+1. [Working group weekly](https://docs.google.com/document/d/1s7xeaBgJJQ0wVu6NS3N17E00cBYiEQ1Guf8uUINvD3M/edit?usp=sharing) _(2019-07-03)_
 1. [Working group weekly](https://drive.google.com/open?id=18wlftB_IiFECO9TyIyNxXMLrH0B5HEk5uswIOFwdTvo) _(2019-06-18)_
-2. [Working group weekly](https://docs.google.com/document/d/1s7xeaBgJJQ0wVu6NS3N17E00cBYiEQ1Guf8uUINvD3M/edit?usp=sharing) _(2019-07-03)_
-3. [Working group weekly](https://docs.google.com/document/d/1yMThXdYYeW6SP48DuIk1khsKuyW06OVEgj0Mh1N1JUA/edit?usp=sharing) _(2019-07-24)_
-4. [Working group weekly](https://drive.google.com/open?id=1a5DzZSAnVlVB0C7mI5tROoiorV2-RGfkfip2nZIbt-Y) _(2019-07-31)_
-5. [Working group bimonthly](https://docs.google.com/document/d/18Uqlgo9FnfRAX-gvCsBcWRMBo2E2qWGrc315Q0gH9qI/edit?usp=sharing) _(2019-08-21)_
-6. [Working group bimonthly](https://docs.google.com/document/d/1BAtFigZkTruFW2aGoZn9diortiSZFW7cbOZMPOaRE80/edit?usp=sharing) _(2019-09-04)_
-7. [Working group bimonthly](https://docs.google.com/document/d/1XtZrptNuHVX5vpWyO8umQrgiEv7LOchj1saso_oo2b0/edit?usp=sharing) _(2019-10-02)_
-8. [Working group bimonthly](https://docs.google.com/document/d/1oylEb7K26I9qcs2AIyvkU-RmEvo-p6KGLpTnrQvhYFY/edit?usp=sharing) _(2019-10-16)_
-9. [Working group media](https://docs.google.com/document/d/1aSavm1U12CVtqUEwKNdXQs7Q5WR5Wfwx01X4kFZ9Ndg/edit?usp=sharing) _(2019-10-16)_
-10. [Working group bimonthly](https://docs.google.com/document/d/1SL6mMTUyFUPgrBChO_OeHVjio8Vnp1s80GVrXdSPKSU/edit?usp=sharing) _(2019-11-13)_
 
 ## External resources
 
