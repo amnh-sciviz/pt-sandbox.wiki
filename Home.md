@@ -8,10 +8,10 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Mock-ups
 
-1. [User flow mock-up that focuses on making different minerals from the same base unit (silicate)](https://xd.adobe.com/view/f3312427-ec7c-4d67-678f-fb284f2a391b-8500/) _(2019-12-06)_
+1. [User flow mock-up that focuses on making different minerals from the same base unit (silicate)](https://xd.adobe.com/view/37b2f4c4-ee7c-4a13-7d3e-acdc74e74a2d-4183/) _(2019-12-06)_
    - [Branching option A](https://xd.adobe.com/view/fd582ad8-4242-4ba4-7425-83a25ef6fc3f-8b69/) - Explicitly give users the choices
    - [Branching option B](https://xd.adobe.com/view/f3312427-ec7c-4d67-678f-fb284f2a391b-8500/) - Highlight the different choices during the interaction, depending on the position (and possibly orientation)
-   - [Branching option C](https://xd.adobe.com/view/f3312427-ec7c-4d67-678f-fb284f2a391b-8500/) - Hybrid of option A and B
+   - [Branching option C](https://xd.adobe.com/view/8d42f1f7-37d9-4ba9-4907-77f58766254a-fb73/) - Hybrid of option A and B
 1. User flow mock-ups from _2019-11-13_ Curatorial meeting
     - [Build version](https://xd.adobe.com/view/4c8853ba-cd7a-418e-404b-8a4ac1bede1a-3ab9/)
     - [Breakdown version](https://xd.adobe.com/view/b35acb06-91ea-445b-4f8f-e85af3dea2d1-c56b/)
