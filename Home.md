@@ -43,7 +43,7 @@ Most documents can be found on in the following places:
 
 Here are documents used in meetings in chronological order starting with most recent:
 
-1. [Periodic Table Big Ideas from Exhibitions](https://drive.google.com/open?id=1e-ACs63kU-t4R72cg0oqTuNUaJDCO_Yi) _(2020-01-07)_
+1. [Periodic Table Big Ideas, revised by group](https://docs.google.com/document/d/1h1hfZoolWK_2d3lflTBct0XlLV_UgQkiPMIcO9pRMp0/edit?usp=sharing) _(2020-01-08)_
 1. [List of minerals and mineral groups from Exhibitions](https://drive.google.com/open?id=1Y_wTJBz3q89Lif2pfnJeGJfKRO9fbZdr) _(2019-11-13)_
     1. [A document that goes into more detail of each mineral/group](https://docs.google.com/document/d/1yhYxUa5sRh_zbZRZPP5hh5Qfpvcv4xrvAY2GCYj6Ypc/edit#) _(2019-11-15)_
 1. [Periodic Table Big Ideas from Exhibitions](https://drive.google.com/file/d/15f8njRQFakRuxheW1UoBKVHFNxmehsIG/view?usp=sharing) _(2019-10-16)_
