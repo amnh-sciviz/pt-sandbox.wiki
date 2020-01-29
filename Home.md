@@ -43,6 +43,7 @@ Most documents can be found on in the following places:
 
 Here are documents used in meetings in chronological order starting with most recent:
 
+1. [Atom colors and sizes](https://docs.google.com/document/d/1TScsJB-mITajYdrJN8ZhBhyhaymrFOgj/edit) _(George, 2019-12-30)_
 1. [Periodic Table Timeline](https://docs.google.com/spreadsheets/d/1lJd_Hiy_f0e6tUymsm9rMaMIkyId7DX1VAT95at0k5Q/edit#gid=0) _(2020-01-17)_
 1. [Periodic Table Big Ideas (updated)](https://docs.google.com/document/d/1h1hfZoolWK_2d3lflTBct0XlLV_UgQkiPMIcO9pRMp0/edit?usp=sharing) _(2020-01-08)_
 1. [List of minerals and mineral groups from Exhibitions](https://drive.google.com/open?id=1Y_wTJBz3q89Lif2pfnJeGJfKRO9fbZdr) _(2019-11-13)_
