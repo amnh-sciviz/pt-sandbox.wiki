@@ -58,6 +58,7 @@ Here are documents used in meetings in chronological order starting with most re
 1. [Mock-ups of variations](https://docs.google.com/document/d/1w7etsSM2nfRqKIyZ4j1LCnzITUqGccp9JzpNAMwJJkQ/edit?usp=sharing) _(2019-05-08)_
 
 ## Meeting Notes
+1. [Working group bimonthly](https://docs.google.com/document/d/1I91XUgjjb66-WctAawnGMCHkXEHbYp98xNYb5xTlSLQ/edit?usp=sharing) _(2020-02-05)_
 1. [Working group bimonthly](https://docs.google.com/document/d/1m2kfwhc9JlqOn_GHPoo8qptaXkLkJfkbHHWO0AoXbfQ/edit?usp=sharing) _(2020-01-08)_
 1. [Working group bimonthly](https://docs.google.com/document/d/1-r2ZqILZOk9ICa7OPXFK97ItEjh_80tzFXW-IXvWgmc/edit?usp=sharing) _(2019-12-11)_
 1. [Working group bimonthly](https://docs.google.com/document/d/1SL6mMTUyFUPgrBChO_OeHVjio8Vnp1s80GVrXdSPKSU/edit?usp=sharing) _(2019-11-13)_
