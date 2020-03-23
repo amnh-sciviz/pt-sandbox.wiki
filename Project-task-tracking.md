@@ -19,3 +19,5 @@ Move the task to the [appropriate column](https://github.com/amnh-sciviz/pt-sand
    - **To do**: these tasks are planned to do for the current "sprint" of work, but currently not assigned or not started
    - **In progress**: currently being worked on.  Make sure the task is assigned to someone at this stage
    - **Done**: is finished. When you mark an issue as "closed", it will automatically put that task in the "Done" column.
+
+While working on a task, you are encouraged to add comments to the thread for questions and updates.  You should be able to @mention specific users if you have a direct question
