@@ -8,6 +8,12 @@ All prototypes and works-in-progress will be posted on the following website:
 
 [https://amnh-sciviz.github.io/pt-sandbox/](https://amnh-sciviz.github.io/pt-sandbox/)
 
+## Tasks
+
+- [Current project's task](https://github.com/amnh-sciviz/pt-sandbox/wiki/Project-task-tracking)
+- [All tasks](https://github.com/amnh-sciviz/pt-sandbox/issues)
+- [Info on how to add/manage tasks](https://github.com/amnh-sciviz/pt-sandbox/wiki/Project-task-tracking)
+
 ## Mock-ups
 
 1. [Screen Recording](https://www.dropbox.com/s/aw76ci53jk7ktrk/HoGM_PeriodicTable_ScreenRecording_2020-02-19.mov?dl=0) showing the resting mode and interactive mode + personal Periodic Table _(2020-02-19)_
