@@ -43,10 +43,16 @@ All prototypes and works-in-progress will be posted on the following website:
 Most documents can be found on in the following places:
 
 - [Google Drive](https://drive.google.com/drive/folders/1Ggy0qUNVZsypaT-Hw6f809ZlZpx88kNa) - for text documents and slideshows
-   - [Technical specifications](https://docs.google.com/document/d/1Cyay75K-_4KS60JoNsV3bNMH4la_CbCSL6qp8RDWfhI/edit?usp=sharing)
 - [Dropbox](https://www.dropbox.com/home/Science%20Visualization/Projects/HoGM_2019) - for label PDFs
    - [Systematics](https://www.dropbox.com/home/Science%20Visualization/Projects/HoGM_2019/Systematics)
    - [Periodic Table Interactive](https://www.dropbox.com/home/Science%20Visualization/Projects/HoGM_2019/Periodic%20Table%20Interactive) - also includes folders for source files for mock-ups and graphics
+
+### Some key documents
+
+- [Technical specifications](https://docs.google.com/document/d/1Cyay75K-_4KS60JoNsV3bNMH4la_CbCSL6qp8RDWfhI/edit?usp=sharing)
+- [Periodic Table Big Ideas](https://docs.google.com/document/d/1h1hfZoolWK_2d3lflTBct0XlLV_UgQkiPMIcO9pRMp0/edit?usp=sharing)
+- [List of minerals and mineral groups from Exhibitions](https://drive.google.com/open?id=1Y_wTJBz3q89Lif2pfnJeGJfKRO9fbZdr) and [a document that goes into more detail of each mineral/group](https://docs.google.com/document/d/1yhYxUa5sRh_zbZRZPP5hh5Qfpvcv4xrvAY2GCYj6Ypc/edit#)
+- [Periodic Table Timeline](https://docs.google.com/spreadsheets/d/1lJd_Hiy_f0e6tUymsm9rMaMIkyId7DX1VAT95at0k5Q/edit#gid=0)
 
 Here are documents used in meetings in chronological order starting with most recent:
 
