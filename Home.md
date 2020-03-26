@@ -16,6 +16,7 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Mock-ups
 
+1. [Using formulas to give hints about what to do next](https://github.com/amnh-sciviz/pt-sandbox/blob/master/mockups/formula_hints_2020-03-26.pdf) _(2020-03-26)_
 1. [Screen Recording](https://www.dropbox.com/s/aw76ci53jk7ktrk/HoGM_PeriodicTable_ScreenRecording_2020-02-19.mov?dl=0) showing the resting mode and interactive mode + personal Periodic Table _(2020-02-19)_
 1. [Screen Recording](https://github.com/amnh-sciviz/pt-sandbox/raw/master/mockups/HoGM_PeriodicTable_ScreenRecording_2020-01-06.mp4) showing the attraction "pulse" animation and Periodic Table background highlighting _(2020-01-06)_
 1. Mockups for relationship between interactivity and the Periodic Table
