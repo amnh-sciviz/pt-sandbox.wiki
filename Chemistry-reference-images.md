@@ -1,8 +1,28 @@
+These images are largely taken from the Systematics label deck PDFs from RAA
+
 ## Periodic Table
 
 ![Periodic Table](https://github.com/amnh-sciviz/pt-sandbox/blob/master/reference_images/periodic_table_source.jpg)
 
 Periodic Table from panel
+
+## Oxides
+
+![Oxides](https://github.com/amnh-sciviz/pt-sandbox/raw/master/reference_images/oxides_formula.PNG)
+
+![Complex oxides](https://github.com/amnh-sciviz/pt-sandbox/raw/master/reference_images/oxides_complex_formula.PNG)
+
+## Halides
+
+![Halides](https://github.com/amnh-sciviz/pt-sandbox/raw/master/reference_images/halides_formula.PNG)
+
+## Carbonates
+
+![Carbonates](https://github.com/amnh-sciviz/pt-sandbox/raw/master/reference_images/carbonates_formula.png)
+
+## Phosphates
+
+![Phosphates](https://github.com/amnh-sciviz/pt-sandbox/blob/master/reference_images/phosphates_formula.png)
 
 ## Silicates
 
@@ -23,4 +43,8 @@ Periodic Table from panel
 ![Chain](https://github.com/amnh-sciviz/pt-sandbox/blob/master/reference_images/chain_silicates.png)
 
 ![Framework](https://github.com/amnh-sciviz/pt-sandbox/blob/master/reference_images/framework_silicates.png)
+
+## Native Elements
+
+![Native Elements](https://github.com/amnh-sciviz/pt-sandbox/blob/master/reference_images/native_elements.png)
 
