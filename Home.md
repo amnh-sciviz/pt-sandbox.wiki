@@ -35,7 +35,7 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Reference images
 
-1. [Chemistry reference images](https://github.com/amnh-sciviz/pt-sandbox/wiki/Chemistry-reference-images)
+1. [Chemistry reference images from label decks](https://github.com/amnh-sciviz/pt-sandbox/wiki/Chemistry-reference-images)
 2. [Images of hall](https://github.com/amnh-sciviz/pt-sandbox/wiki/Images-of-HGM)
 
 ## Documents
