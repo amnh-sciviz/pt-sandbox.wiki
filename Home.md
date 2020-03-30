@@ -16,7 +16,7 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Mock-ups
 
-1. Meta messages _(2020-03-30)_
+1. Meta messages _(2020-03-30)_ - for best viewing, resize your browser so that all content is visible
    - [Minerals are mostly compounds of elements from the two sides of the periodic table.](https://xd.adobe.com/view/1bf24f7d-6622-4eb5-78c1-5df1b01c19c7-6dc3/?fullscreen)
    - [Different building blocks can be combined in different ways to form different minerals.](https://xd.adobe.com/view/018d66ab-f3a1-4987-50eb-628985aa63b2-77bc/?fullscreen)
 1. [Using formulas to give hints about what to do next](https://github.com/amnh-sciviz/pt-sandbox/blob/master/mockups/formula_hints_2020-03-26.pdf) _(2020-03-26)_
