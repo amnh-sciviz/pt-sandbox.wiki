@@ -10,7 +10,7 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Tasks
 
-- [Current project's task](https://github.com/amnh-sciviz/pt-sandbox/wiki/Project-task-tracking)
+- [Current project's task](https://github.com/amnh-sciviz/pt-sandbox/projects/1)
 - [All tasks](https://github.com/amnh-sciviz/pt-sandbox/issues)
 - [Info on how to add/manage tasks](https://github.com/amnh-sciviz/pt-sandbox/wiki/Project-task-tracking)
 
