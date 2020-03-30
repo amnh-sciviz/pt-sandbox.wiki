@@ -16,6 +16,9 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Mock-ups
 
+1. Meta messages _(2020-03-30)_
+   - [Minerals are mostly compounds of elements from the two sides of the periodic table.](https://xd.adobe.com/view/1bf24f7d-6622-4eb5-78c1-5df1b01c19c7-6dc3/?fullscreen)
+   - [Different building blocks can be combined in different ways to form different minerals.](https://xd.adobe.com/view/018d66ab-f3a1-4987-50eb-628985aa63b2-77bc/?fullscreen)
 1. [Using formulas to give hints about what to do next](https://github.com/amnh-sciviz/pt-sandbox/blob/master/mockups/formula_hints_2020-03-26.pdf) _(2020-03-26)_
 1. [Screen Recording](https://www.dropbox.com/s/aw76ci53jk7ktrk/HoGM_PeriodicTable_ScreenRecording_2020-02-19.mov?dl=0) showing the resting mode and interactive mode + personal Periodic Table _(2020-02-19)_
 1. [Screen Recording](https://github.com/amnh-sciviz/pt-sandbox/raw/master/mockups/HoGM_PeriodicTable_ScreenRecording_2020-01-06.mp4) showing the attraction "pulse" animation and Periodic Table background highlighting _(2020-01-06)_
