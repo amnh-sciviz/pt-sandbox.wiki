@@ -61,7 +61,7 @@ Most documents can be found on in the following places:
 
 Here are documents used in meetings in chronological order starting with most recent:
 
-1. [Finale Content from Exhibitions](https://drive.google.com/drive/folders/1Ggy0qUNVZsypaT-Hw6f809ZlZpx88kNa) _(2020-04-07)_
+1. [Finale Content from Exhibitions](https://docs.google.com/document/d/1DiYoqnk4aiiEHLvoUXyRnjeCBqtv-ppS/edit) _(2020-04-07)_
     - [And a supporting document on the format of finale content](https://docs.google.com/document/d/1tPAPvOa_2KDkcB4yse5G0qZs1oQZ5-sax82BgPNR6II/edit)
 1. [Decision trees for mineral formation](https://github.com/amnh-sciviz/pt-sandbox/raw/master/mockups/decision_trees_2020-03-17.pdf) _(2020-03-18)_ - last updated _(2020-03-26)_
 1. [Periodic Table Timeline](https://docs.google.com/spreadsheets/d/1lJd_Hiy_f0e6tUymsm9rMaMIkyId7DX1VAT95at0k5Q/edit#gid=0) _(2020-01-17)_
