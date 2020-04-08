@@ -95,6 +95,11 @@ Here are documents used in meetings in chronological order starting with most re
 1. [Working group weekly](https://docs.google.com/document/d/1s7xeaBgJJQ0wVu6NS3N17E00cBYiEQ1Guf8uUINvD3M/edit?usp=sharing) _(2019-07-03)_
 1. [Working group weekly](https://drive.google.com/open?id=18wlftB_IiFECO9TyIyNxXMLrH0B5HEk5uswIOFwdTvo) _(2019-06-18)_
 
+## User testing
+
+1. [Remote one-on-one user testing session outline](https://docs.google.com/document/d/1WqQsxZbiLJ3dfscL2w156eoCIf0XBqqpeSplhqC0ksI/edit?usp=sharing) _(2020-04-08)_
+1. [User testing groups and budget](https://docs.google.com/document/d/1VsUNsYmiWzRJsjjTuoGzFMFifbGqqRCcwNN3Sbc9s7s/edit#heading=h.79z86gzfnket) **outdated** _(2019-08-07)_
+
 ## External resources
 
 - [Mindat](https://www.mindat.org/) - open database of minerals, rocks, meteorites and the localities they come from
