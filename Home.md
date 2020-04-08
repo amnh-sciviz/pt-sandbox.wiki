@@ -1,7 +1,5 @@
 This Wiki will document the _Periodic Table Interactive Media Installation_ in the Hall of Gems and Minerals. Contact bfoo@amnh.org with any questions.
 
-All content is listed with the newest entries at the top.
-
 1. [Prototypes](#prototypes)
 1. [Tasks](#tasks)
 1. [Mock-ups](#mock-ups)
@@ -10,6 +8,8 @@ All content is listed with the newest entries at the top.
 1. [Meeting Notes](#meeting-notes)
 1. [User testing](#user-testing)
 1. [External resources](#external-resources)
+
+All content is listed with the newest entries at the top.
 
 ## Prototypes
 
