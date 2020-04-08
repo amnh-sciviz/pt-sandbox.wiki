@@ -1,7 +1,7 @@
 This Wiki will document the _Periodic Table Interactive Media Installation_ in the Hall of Gems and Minerals. Contact bfoo@amnh.org with any questions.
 
-1. [Prototypes](#prototypes)
 1. [Tasks & statuses](#tasks--statuses)
+1. [Prototypes](#prototypes)
 1. [Mock-ups](#mock-ups)
 1. [Reference images](#reference-images)
 1. [Documents](#documents)
@@ -11,12 +11,6 @@ This Wiki will document the _Periodic Table Interactive Media Installation_ in t
 
 All content is listed with the newest entries at the top.
 
-## Prototypes
-
-All prototypes and works-in-progress will be posted on the following website:
-
-[https://amnh-sciviz.github.io/pt-sandbox/](https://amnh-sciviz.github.io/pt-sandbox/)
-
 ## Tasks & Statuses
 
 - [Current project's tasks](https://github.com/amnh-sciviz/pt-sandbox/projects/1)
@@ -24,6 +18,12 @@ All prototypes and works-in-progress will be posted on the following website:
     - [Info on how to add/manage tasks](https://github.com/amnh-sciviz/pt-sandbox/wiki/Project-task-tracking)
 - [A list of minerals for tracking the status of crystal structure files](https://docs.google.com/document/d/13Bi0e1RYbJwZgzy9JYqw4K7b_lymOez1Xh7NcqBKadA/edit#)
     - [Current repository of crystal files](https://www.dropbox.com/home/Science%20Visualization/Projects/HoGM_2019)
+
+## Prototypes
+
+All prototypes and works-in-progress will be posted on the following website:
+
+[https://amnh-sciviz.github.io/pt-sandbox/](https://amnh-sciviz.github.io/pt-sandbox/)
 
 ## Mock-ups
 
