@@ -13,6 +13,8 @@ All content is listed with the newest entries at the top.
 
 ## Tasks & Statuses
 
+These are often-updated documents/pages that track various statuses and tasks of the project
+
 - [Current project's tasks](https://github.com/amnh-sciviz/pt-sandbox/projects/1)
     - [All tasks](https://github.com/amnh-sciviz/pt-sandbox/issues)
     - [Info on how to add/manage tasks](https://github.com/amnh-sciviz/pt-sandbox/wiki/Project-task-tracking)
