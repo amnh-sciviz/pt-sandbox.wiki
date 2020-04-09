@@ -5,8 +5,8 @@ This Wiki will document the _Periodic Table Interactive Media Installation_ in t
 1. [Mock-ups](#mock-ups)
 1. [Reference images](#reference-images)
 1. [Documents](#documents)
-1. [Meeting Notes](#meeting-notes)
 1. [User testing](#user-testing)
+1. [Meeting Notes](#meeting-notes)
 1. [External resources](#external-resources)
 
 All content is listed with the newest entries at the top.
@@ -94,6 +94,13 @@ Here are documents used in meetings in chronological order starting with most re
 1. [Presentation document for first meeting with curatorial](https://docs.google.com/document/d/1BZjvWqhvpRwn9hgkPxOatYLG9dmLefIVo2KRBTJ6E3U/edit?usp=sharing) _(2019-06-18)_
 1. [Mock-ups of variations](https://docs.google.com/document/d/1w7etsSM2nfRqKIyZ4j1LCnzITUqGccp9JzpNAMwJJkQ/edit?usp=sharing) _(2019-05-08)_
 
+## User testing
+
+1. [Remote single-user testing session outline](https://docs.google.com/document/d/1WqQsxZbiLJ3dfscL2w156eoCIf0XBqqpeSplhqC0ksI/edit?usp=sharing) _(2020-04-08)_
+   1. [Associated user testing form](https://forms.gle/zPergwaH9qyJSyYF6)
+   1. [Link to edit form](https://docs.google.com/forms/d/14OpXrDTRYU8-GaFa8b39FfVFhIp86NfceJAim8PLGxM/edit?usp=sharing)
+1. [User testing groups and budget](https://docs.google.com/document/d/1VsUNsYmiWzRJsjjTuoGzFMFifbGqqRCcwNN3Sbc9s7s/edit#heading=h.79z86gzfnket) **outdated** _(2019-08-07)_
+
 ## Meeting Notes
 1. [Working group bimonthly](https://docs.google.com/document/d/1rAhN2Y39uvewrcJbxZI9oFb_Y-7vIO3npjjGuGsZMRs/edit?usp=sharing) _(2020-02-19)_
 1. [Working group bimonthly](https://docs.google.com/document/d/1I91XUgjjb66-WctAawnGMCHkXEHbYp98xNYb5xTlSLQ/edit?usp=sharing) _(2020-02-05)_
@@ -108,13 +115,6 @@ Here are documents used in meetings in chronological order starting with most re
 1. [Working group weekly](https://docs.google.com/document/d/1yMThXdYYeW6SP48DuIk1khsKuyW06OVEgj0Mh1N1JUA/edit?usp=sharing) _(2019-07-24)_
 1. [Working group weekly](https://docs.google.com/document/d/1s7xeaBgJJQ0wVu6NS3N17E00cBYiEQ1Guf8uUINvD3M/edit?usp=sharing) _(2019-07-03)_
 1. [Working group weekly](https://drive.google.com/open?id=18wlftB_IiFECO9TyIyNxXMLrH0B5HEk5uswIOFwdTvo) _(2019-06-18)_
-
-## User testing
-
-1. [Remote single-user testing session outline](https://docs.google.com/document/d/1WqQsxZbiLJ3dfscL2w156eoCIf0XBqqpeSplhqC0ksI/edit?usp=sharing) _(2020-04-08)_
-   1. [Associated user testing form](https://forms.gle/zPergwaH9qyJSyYF6)
-   1. [Link to edit form](https://docs.google.com/forms/d/14OpXrDTRYU8-GaFa8b39FfVFhIp86NfceJAim8PLGxM/edit?usp=sharing)
-1. [User testing groups and budget](https://docs.google.com/document/d/1VsUNsYmiWzRJsjjTuoGzFMFifbGqqRCcwNN3Sbc9s7s/edit#heading=h.79z86gzfnket) **outdated** _(2019-08-07)_
 
 ## External resources
 
