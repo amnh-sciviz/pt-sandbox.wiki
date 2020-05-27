@@ -30,6 +30,7 @@ All prototypes and works-in-progress will be posted on the following website:
 ## Mock-ups
 
 1. [Mock-up for showing how to maintain two sets of colors on the Periodic Table in the interactive](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/mockup_colors_2020-05-01.png) _(2020-05-01)_
+   - Some reference images for showing the low contrast issues with using colors from label deck PT: [1](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/microcline_new_colors.png) [2](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/microcline_CU_colors.png)
 1. [User flow of starting the game from resting mode.](https://xd.adobe.com/view/ad2d9134-fa99-4084-72d9-cfd024ea8438-db1c/?fullscreen&hints=off) _(2020-04-08)_ - for best viewing, resize your browser so that all content is visible
 1. [Personal periodic table: How to show mutiple periodic tables and how users interact with personal tables.](https://xd.adobe.com/view/c66b8c7a-efcd-4fe7-5467-93084c101285-b05a/?fullscreen) _(2020-03-30)_ -
 1. Meta messages _(2020-03-30)_ - for best viewing, resize your browser so that all content is visible
