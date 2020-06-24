@@ -101,7 +101,7 @@ Here are documents used in meetings in chronological order starting with most re
 1. [Remote single-user testing session outline](https://docs.google.com/document/d/1WqQsxZbiLJ3dfscL2w156eoCIf0XBqqpeSplhqC0ksI/edit?usp=sharing) _(2020-04-08)_
    1. [Associated user testing form](https://forms.gle/zPergwaH9qyJSyYF6)
    1. [Link to edit form](https://docs.google.com/forms/d/14OpXrDTRYU8-GaFa8b39FfVFhIp86NfceJAim8PLGxM/edit?usp=sharing)
-   1. [Link to form submissions](https://docs.google.com/forms/d/14OpXrDTRYU8-GaFa8b39FfVFhIp86NfceJAim8PLGxM/edit#responses)
+   1. [Link to form submissions](https://docs.google.com/spreadsheets/d/1D1rt7gu360LMLVmX3MjZRwYlHIYsEfQfbLf32CB0pKY/edit#gid=1493825742)
 1. [Summary of sessions](https://docs.google.com/document/d/1KkFirFszEIJYBtKugfzrA9ycGDvB3vzaVVXccJBrs60/edit?usp=sharing) _(ongoing)_
 1. [User testing groups and budget](https://docs.google.com/document/d/1VsUNsYmiWzRJsjjTuoGzFMFifbGqqRCcwNN3Sbc9s7s/edit#heading=h.79z86gzfnket) **outdated** _(2019-08-07)_
 
