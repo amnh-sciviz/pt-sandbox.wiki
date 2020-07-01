@@ -29,6 +29,7 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Mock-ups
 
+1. [Findings from user testing and mockups for contextual hint/guidance design (WIP)](https://xd.adobe.com/view/c6091663-4d1f-40c1-61d4-b1d46db456b8-b038/) _(2020-07-01)_
 1. [Mock-up for showing how to maintain two sets of colors on the Periodic Table in the interactive](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/mockup_colors_2020-05-01.png) _(2020-05-01)_
    - Some reference images for showing the low contrast issues with using colors from label deck PT: [1](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/microcline_new_colors.png) [2](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/microcline_CU_colors.png)
 1. [User flow of starting the game from resting mode.](https://xd.adobe.com/view/ad2d9134-fa99-4084-72d9-cfd024ea8438-db1c/?fullscreen&hints=off) _(2020-04-08)_ - for best viewing, resize your browser so that all content is visible
@@ -39,7 +40,7 @@ All prototypes and works-in-progress will be posted on the following website:
 1. [Using formulas to give hints about what to do next](https://github.com/amnh-sciviz/pt-sandbox/blob/master/mockups/formula_hints_2020-03-26.pdf) _(2020-03-26)_
 1. [Screen Recording](https://www.dropbox.com/s/aw76ci53jk7ktrk/HoGM_PeriodicTable_ScreenRecording_2020-02-19.mov?dl=0) showing the resting mode and interactive mode + personal Periodic Table _(2020-02-19)_
 1. [Screen Recording](https://github.com/amnh-sciviz/pt-sandbox/raw/master/mockups/HoGM_PeriodicTable_ScreenRecording_2020-01-06.mp4) showing the attraction "pulse" animation and Periodic Table background highlighting _(2020-01-06)_
-1. Mockups for relationship between interactivity and the Periodic Table
+1. Mockups for the relationship between interactivity and the Periodic Table
    - [A large periodic table in the background highlighting elements as they are interacted with](https://slack-files.com/T1JFEB82Z-FRL77M0LX-35bd0451d4) _(2019-12-10)_
 1. [User flow mock-up that focuses on making different minerals from the same base unit (silicate)](https://xd.adobe.com/view/37b2f4c4-ee7c-4a13-7d3e-acdc74e74a2d-4183/) _(2019-12-06)_
    - [Branching option A](https://xd.adobe.com/view/fd582ad8-4242-4ba4-7425-83a25ef6fc3f-8b69/) - Explicitly give users the choices
