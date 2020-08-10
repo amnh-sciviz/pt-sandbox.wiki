@@ -78,6 +78,7 @@ Most documents can be found on in the following places:
 
 Here are documents used in meetings in chronological order starting with most recent:
 
+1. [Messaging for invalid and counterintuitive combinations](https://docs.google.com/document/d/1RSZySeZ1kLW8DB9PEvH0kRFXV4Vinf10Y85RHXf3gEk/edit?usp=sharing) _2020-08-10_
 1. [Finale Content from Exhibitions](https://docs.google.com/document/d/1DiYoqnk4aiiEHLvoUXyRnjeCBqtv-ppS/edit) _(2020-04-07)_
     - [And a supporting document on the format of finale content](https://docs.google.com/document/d/1tPAPvOa_2KDkcB4yse5G0qZs1oQZ5-sax82BgPNR6II/edit)
 1. [Decision trees for mineral formation](https://github.com/amnh-sciviz/pt-sandbox/raw/master/mockups/decision_trees_2020-03-17.pdf) _(2020-03-18)_ - last updated _(2020-03-26)_
