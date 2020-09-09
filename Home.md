@@ -98,6 +98,7 @@ Here are documents used in meetings in chronological order starting with most re
 1. [Presentation document for first meeting with curatorial](https://docs.google.com/document/d/1BZjvWqhvpRwn9hgkPxOatYLG9dmLefIVo2KRBTJ6E3U/edit?usp=sharing) _(2019-06-18)_
 1. [Mood Boards, Periodic Table](https://docs.google.com/document/d/143Oa26RpeCWxPONOdwJMpvr0LC63RTjFlb4HvcvC8Io/edit?usp=sharing)  _(2019-05-15)_
 1. [Mock-ups of variations](https://docs.google.com/document/d/1w7etsSM2nfRqKIyZ4j1LCnzITUqGccp9JzpNAMwJJkQ/edit?usp=sharing) _(2019-05-08)_
+1. [Inspiration, Hall of Gems and Minerals](https://docs.google.com/document/d/1T_n8JDH3x3sO1hhY2XNz5waOt7ybrrJuK_6JKRVIxvs/edit?usp=sharing) _(2019-04-28)_
 
 ## User testing
 
