@@ -96,6 +96,7 @@ Here are documents used in meetings in chronological order starting with most re
 1. [Visual language and interactivity V2](https://docs.google.com/document/d/103Y0BuP5b3yA110JzgmpWjo3Ca7uxi377Sh5ZzkchOA/edit?usp=sharing) _(2019-07-31)_
 1. [Visual language of chemistry concepts](https://docs.google.com/document/d/1qCe3SV4ca7L1mg54usEK-v-tb_da_tM3-xdY7l_CJyQ/edit?usp=sharing) _(2019-06-25)_
 1. [Presentation document for first meeting with curatorial](https://docs.google.com/document/d/1BZjvWqhvpRwn9hgkPxOatYLG9dmLefIVo2KRBTJ6E3U/edit?usp=sharing) _(2019-06-18)_
+1. [Mood Boards, Periodic Table](https://docs.google.com/document/d/143Oa26RpeCWxPONOdwJMpvr0LC63RTjFlb4HvcvC8Io/edit?usp=sharing)  _(2019-05-15)_
 1. [Mock-ups of variations](https://docs.google.com/document/d/1w7etsSM2nfRqKIyZ4j1LCnzITUqGccp9JzpNAMwJJkQ/edit?usp=sharing) _(2019-05-08)_
 
 ## User testing
