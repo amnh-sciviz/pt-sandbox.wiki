@@ -79,6 +79,7 @@ Most documents can be found on in the following places:
 
 Here are documents used in meetings in chronological order starting with most recent:
 
+1. [PT - UX Specification](https://docs.google.com/document/d/1hg803uhIUJ6WoaBWx656xVZYW76lgPvEg8PLQ3oAdbs/edit?usp=sharing) _(2020-09-21)_
 1. [Overview of the periodic table media installation’s organization, content, and behavior](https://docs.google.com/document/d/1h2g0rYLZGKJOwQDM3kh4XStwf5-vrqs--P82sad86Ek/edit?usp=sharing) _2020-08-26_
 1. [Messaging for invalid and counterintuitive combinations](https://docs.google.com/document/d/1RSZySeZ1kLW8DB9PEvH0kRFXV4Vinf10Y85RHXf3gEk/edit?usp=sharing) _2020-08-10_
 1. [Finale Content from Exhibitions](https://docs.google.com/document/d/1DiYoqnk4aiiEHLvoUXyRnjeCBqtv-ppS/edit) _(2020-04-07)_
