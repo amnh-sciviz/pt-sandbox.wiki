@@ -73,13 +73,15 @@ Most documents can be found on in the following places:
 ### Some key documents
 
 - [Technical specifications](https://docs.google.com/document/d/1Cyay75K-_4KS60JoNsV3bNMH4la_CbCSL6qp8RDWfhI/edit?usp=sharing)
-- [Periodic Table Big Ideas](https://docs.google.com/document/d/1h1hfZoolWK_2d3lflTBct0XlLV_UgQkiPMIcO9pRMp0/edit?usp=sharing)
+- [Periodic table big ideas and meta messages](https://docs.google.com/document/d/10RJf54B4s7AH054KzRo1siYeMwhBnSQcT2qRcBEzSHA/edit?usp=sharing)
+   - An older version: [Periodic Table Big Ideas](https://docs.google.com/document/d/1h1hfZoolWK_2d3lflTBct0XlLV_UgQkiPMIcO9pRMp0/edit?usp=sharing)
 - [List of minerals and mineral groups from Exhibitions](https://drive.google.com/open?id=1Y_wTJBz3q89Lif2pfnJeGJfKRO9fbZdr) and [a document that goes into more detail of each mineral/group](https://docs.google.com/document/d/1yhYxUa5sRh_zbZRZPP5hh5Qfpvcv4xrvAY2GCYj6Ypc/edit#)
 - [Periodic Table Timeline](https://docs.google.com/spreadsheets/d/1lJd_Hiy_f0e6tUymsm9rMaMIkyId7DX1VAT95at0k5Q/edit#gid=0)
 
 Here are documents used in meetings in chronological order starting with most recent:
 
 1. [PT - UX Specification](https://docs.google.com/document/d/1hg803uhIUJ6WoaBWx656xVZYW76lgPvEg8PLQ3oAdbs/edit?usp=sharing) _(2020-09-21)_
+1. [Periodic table big ideas and meta messages (updated](https://docs.google.com/document/d/10RJf54B4s7AH054KzRo1siYeMwhBnSQcT2qRcBEzSHA/edit?usp=sharing) _(2020-09-15)_
 1. [Overview of the periodic table media installation’s organization, content, and behavior](https://docs.google.com/document/d/1h2g0rYLZGKJOwQDM3kh4XStwf5-vrqs--P82sad86Ek/edit?usp=sharing) _2020-08-26_
 1. [Messaging for invalid and counterintuitive combinations](https://docs.google.com/document/d/1RSZySeZ1kLW8DB9PEvH0kRFXV4Vinf10Y85RHXf3gEk/edit?usp=sharing) _2020-08-10_
 1. [Finale Content from Exhibitions](https://docs.google.com/document/d/1DiYoqnk4aiiEHLvoUXyRnjeCBqtv-ppS/edit) _(2020-04-07)_
