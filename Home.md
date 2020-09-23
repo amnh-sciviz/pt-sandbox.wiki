@@ -18,7 +18,7 @@ These are often-updated documents/pages that track various statuses and tasks of
 - [Current project's tasks](https://github.com/amnh-sciviz/pt-sandbox/projects/1)
     - [All tasks](https://github.com/amnh-sciviz/pt-sandbox/issues)
     - [Info on how to add/manage tasks](https://github.com/amnh-sciviz/pt-sandbox/wiki/Project-task-tracking)
-- [A list of minerals for tracking the status of crystal structure files](https://docs.google.com/document/d/13Bi0e1RYbJwZgzy9JYqw4K7b_lymOez1Xh7NcqBKadA/edit#)
+- [A list of minerals for tracking the status of crystal structure files](https://docs.google.com/spreadsheets/d/1DpnAvKMC0FPajC3jUeSpfUcdI9Y7ZcgQDuQngcGwnXc/edit#gid=0) - (also [an older version here](https://docs.google.com/document/d/13Bi0e1RYbJwZgzy9JYqw4K7b_lymOez1Xh7NcqBKadA/edit#))
     - [Current repository of crystal files](https://www.dropbox.com/home/Science%20Visualization/Projects/HoGM_2019)
 
 ## Prototypes
