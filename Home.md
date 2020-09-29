@@ -29,6 +29,7 @@ All prototypes and works-in-progress will be posted on the following website:
 
 ## Mock-ups
 
+1. [Mock-up for the pay-off state](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/mockup_payoff_2020-09-29.jpg) _(2020-09-29)_
 1. [Meta message for "Nearly all minerals contain oxygen"](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/meta_2020-09-10_oxygen.jpg) _(2020-09-10)_
 1. [Findings from user testing and mockups for contextual hint/guidance design (WIP)](https://xd.adobe.com/view/c6091663-4d1f-40c1-61d4-b1d46db456b8-b038/) _(2020-07-01)_
 1. [Mock-up for showing how to maintain two sets of colors on the Periodic Table in the interactive](https://raw.githubusercontent.com/amnh-sciviz/pt-sandbox/master/mockups/mockup_colors_2020-05-01.png) _(2020-05-01)_
