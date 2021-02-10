@@ -73,7 +73,7 @@ Most documents can be found on in the following places:
 
 ### Some key documents
 
-- [Technical specifications](https://docs.google.com/document/d/1Cyay75K-_4KS60JoNsV3bNMH4la_CbCSL6qp8RDWfhI/edit?usp=sharing)
+- [Developer's Guide](https://docs.google.com/document/d/1Cyay75K-_4KS60JoNsV3bNMH4la_CbCSL6qp8RDWfhI/edit?usp=sharing)
 - [Periodic table big ideas and meta messages](https://docs.google.com/document/d/10RJf54B4s7AH054KzRo1siYeMwhBnSQcT2qRcBEzSHA/edit?usp=sharing)
    - An older version: [Periodic Table Big Ideas](https://docs.google.com/document/d/1h1hfZoolWK_2d3lflTBct0XlLV_UgQkiPMIcO9pRMp0/edit?usp=sharing)
 - [List of minerals and mineral groups from Exhibitions](https://drive.google.com/open?id=1Y_wTJBz3q89Lif2pfnJeGJfKRO9fbZdr) and [a document that goes into more detail of each mineral/group](https://docs.google.com/document/d/1yhYxUa5sRh_zbZRZPP5hh5Qfpvcv4xrvAY2GCYj6Ypc/edit#)
