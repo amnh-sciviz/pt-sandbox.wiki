@@ -1,4 +1,4 @@
-This Wiki will document the _Periodic Table Interactive Media Installation_ in the Hall of Gems and Minerals. Contact bfoo@amnh.org with any questions.
+This Wiki will document the _Periodic Table Interactive Media Installation_ in the Hall of Gems and Minerals. Contact echae@amnh.org with any questions.
 
 1. [Tasks & statuses](#tasks--statuses)
 1. [Prototypes](#prototypes)
